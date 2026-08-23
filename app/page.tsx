@@ -1,5 +1,5 @@
 const swatches = [
-  { id: "profile-preview", number: "01", title: "概述", english: "ABOUT ME", note: "认识我，以及我如何理解产品、内容与用户。", preview: "产品运营 / 产品经理方向，工业设计背景。这里会放个人信息、能力关键词与我的工作方式。", className: "swatch-profile" },
+  { id: "profile-preview", number: "01", title: "个人简介", english: "ABOUT ME", note: "认识我，以及我如何理解产品、内容与用户。", preview: "产品运营 / 产品经理方向，工业设计背景。这里会放个人信息、能力关键词与我的工作方式。", className: "swatch-profile" },
   { id: "experience-preview", number: "02", title: "经历", english: "EXPERIENCE", note: "实习经历与校园经历。", preview: "把经历做成一份可以展开的版型：做过什么、如何推进，以及从中学到了什么。", className: "swatch-experience" },
   { id: "works-preview", number: "03", title: "作品", english: "SELECTED WORKS", note: "炫图 AI、本科作品与网站共创记录。", preview: "作品会按项目目标、我的行动和结果来呈现，重点展示炫图 AI 社媒运营与本科作品集。", className: "swatch-works" },
   { id: "off-duty-preview", number: "04", title: "爱好", english: "OFF DUTY", note: "打开我的缝纫抽屉。", preview: "发圈、化妆包和一些不太完美但很有生命力的小作品，也记录从布料到成品的过程。", className: "swatch-hobby" },
@@ -19,6 +19,7 @@ export default function Home() {
             <p className="section-label">CURRENT ROLE</p>
             <p className="role-line">产品运营 · 产品经理</p>
             <p>我习惯从用户出发，把需求理清、把产品讲明白，再用内容与运营让它真正被看见。</p>
+            <p className="working-thread">把用户需求、产品体验与运营增长，<em>缝在一起。</em></p>
           </section>
           <section className="material-legend" aria-label="网站板块图例">
             <p className="section-label">MATERIAL INDEX</p>
@@ -49,16 +50,26 @@ export default function Home() {
             <img src="/images/sewing/scrunchie-process-2.jpg" alt="李梓慧制作的格纹与蕾丝发圈" />
             <figcaption>OFF DUTY SAMPLE / handmade by LZH</figcaption>
           </figure>
-          <div className="board-copy">
-            <p className="section-label">MY WORKING THREAD</p>
-            <h2>把用户需求、<br />产品体验与运营增长，<br /><em>缝在一起。</em></h2>
-            <p>这张工作台不是成品展柜，而是我的思考与实践正在发生的地方。</p>
-          </div>
           <nav className="fabric-navigation" aria-label="网站板块">
             {swatches.map((swatch) => (
               <a className={`fabric-swatch ${swatch.className}`} href={`#${swatch.id}`} key={swatch.id}>
                 <span className="swatch-stitch" aria-hidden="true" />
                 <span className="swatch-number">{swatch.number}</span>
+                {swatch.id === "profile-preview" && (
+                  <span className="profile-mini-photo"><img src="/images/profile-photo.png" alt="" /></span>
+                )}
+                {swatch.id === "experience-preview" && (
+                  <span className="experience-outline" aria-hidden="true">
+                    <span><b>01</b> 实习经历</span><span><b>02</b> 校园经历</span>
+                  </span>
+                )}
+                {swatch.id === "works-preview" && (
+                  <span className="works-strip" aria-hidden="true">
+                    <img src="/images/portfolio/lets-cook.jpg" alt="" />
+                    <img src="/images/portfolio/brand-ip.jpg" alt="" />
+                    <img src="/images/portfolio/boxing-app.jpg" alt="" />
+                  </span>
+                )}
                 <span className="swatch-title">{swatch.title}</span>
                 <span className="swatch-english">{swatch.english}</span>
                 <span className="swatch-note">{swatch.note}</span>
