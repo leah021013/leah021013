@@ -19,7 +19,6 @@ export default function Home() {
             <p className="section-label">CURRENT ROLE</p>
             <p className="role-line">产品运营 · 产品经理</p>
             <p>我习惯从用户出发，把需求理清、把产品讲明白，再用内容与运营让它真正被看见。</p>
-            <p className="working-thread">把用户需求、产品体验与运营增长，<em>缝在一起。</em></p>
           </section>
           <section className="material-legend" aria-label="网站板块图例">
             <p className="section-label">MATERIAL INDEX</p>
@@ -50,6 +49,11 @@ export default function Home() {
             <img src="/images/sewing/scrunchie-process-2.jpg" alt="李梓慧制作的格纹与蕾丝发圈" />
             <figcaption>OFF DUTY SAMPLE / handmade by LZH</figcaption>
           </figure>
+          <div className="board-copy">
+            <p className="section-label">MY WORKING THREAD</p>
+            <h2>把用户需求、产品体验与运营增长，<em>缝在一起。</em></h2>
+            <p>这张工作台不是成品展柜，而是我的思考与实践正在发生的地方。</p>
+          </div>
           <nav className="fabric-navigation" aria-label="网站板块">
             {swatches.map((swatch) => (
               <a className={`fabric-swatch ${swatch.className}`} href={`#${swatch.id}`} key={swatch.id}>
