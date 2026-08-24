@@ -210,9 +210,15 @@ body:has(.profile-page) { height:auto; overflow:auto; background:#e7ddd0; }
 }
 .profile-header {
   position:fixed; z-index:40; top:18px; left:50%; width:min(1450px,calc(100% - 48px)); height:72px; margin:0; padding:0 18px 0 24px;
-  transform:translateX(-50%);
+  transform:translateX(-50%); isolation:isolate;
   display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:30px;
   background:transparent;
+}
+.profile-header::before {
+  content:""; position:absolute; z-index:-1; top:-18px; bottom:-10px; left:50%; width:100vw; transform:translateX(-50%);
+  border-bottom:1px solid rgba(72,58,48,.12); background:
+    repeating-linear-gradient(0deg,transparent 0 4px,rgba(80,66,54,.022) 4px 5px),
+    rgba(233,223,210,.97); box-shadow:0 10px 24px rgba(67,52,42,.055); backdrop-filter:blur(12px);
 }
 .profile-brand { display:flex; flex-direction:column; gap:3px; width:max-content; text-decoration:none; }
 .profile-brand span { color:var(--soft-ink); font:8px Consolas,monospace; letter-spacing:.12em; }
