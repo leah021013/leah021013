@@ -199,7 +199,7 @@ body:has(.profile-page) { height:auto; overflow:auto; background:#e7ddd0; }
     repeating-linear-gradient(0deg,transparent 0 4px,rgba(80,66,54,.025) 4px 5px),
     #e9dfd2;
 }
-.profile-first-screen { position:relative; min-height:100vh; padding:18px 24px 82px; overflow:hidden; }
+.profile-first-screen { position:relative; min-height:100vh; padding:104px 24px 82px; overflow:hidden; }
 .profile-first-screen::before {
   content:""; position:absolute; inset:80px -6% auto auto; width:34vw; height:34vw; border:1px solid rgba(111,51,64,.12); border-radius:50%; pointer-events:none;
 }
@@ -209,7 +209,8 @@ body:has(.profile-page) { height:auto; overflow:auto; background:#e7ddd0; }
   box-shadow:0 0 0 20px rgba(146,155,139,.045),0 0 0 42px rgba(111,51,64,.025);
 }
 .profile-header {
-  position:relative; z-index:10; width:min(1450px,100%); height:72px; margin:0 auto; padding:0 18px 0 24px;
+  position:fixed; z-index:40; top:18px; left:50%; width:min(1450px,calc(100% - 48px)); height:72px; margin:0; padding:0 18px 0 24px;
+  transform:translateX(-50%);
   display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:30px;
   background:transparent;
 }
@@ -314,8 +315,8 @@ body:has(.profile-page) { height:auto; overflow:auto; background:#e7ddd0; }
 .contact-dialog figcaption { margin-top:7px; color:var(--soft-ink); font-size:9px; text-align:center; }
 
 @media (max-width:900px) {
-  .profile-first-screen { padding:12px 14px 76px; }
-  .profile-header { grid-template-columns:1fr auto; height:auto; min-height:70px; padding:12px 16px; }
+  .profile-first-screen { padding:112px 14px 76px; }
+  .profile-header { top:12px; width:calc(100% - 28px); grid-template-columns:1fr auto; height:auto; min-height:70px; padding:12px 16px; }
   .profile-nav { grid-column:1/-1; grid-row:2; order:3; width:100%; height:38px; justify-content:space-around; gap:10px; }
   .profile-nav a { height:38px; font-size:11px; }
   .profile-nav a::after { bottom:0; }

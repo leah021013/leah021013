@@ -19,7 +19,6 @@ export default function PhotoCarousel() {
     <section className="photo-sample-book" aria-label="个人照片样片册">
       <div className="sample-book-label">
         <span>PHOTO SAMPLES</span>
-        <small>左右滑动或点击箭头查看</small>
       </div>
       <div
         className="photo-stage"
