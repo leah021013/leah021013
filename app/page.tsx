@@ -39,9 +39,6 @@ export default function Home() {
         <section className="workbench" id="atelier-board" aria-label="可交互的缝纫工作台">
           <div className="board-topline"><span>WORKTABLE 01</span><span>PORTFOLIO PATTERN · 2026</span></div>
           <div className="pattern-paper" aria-hidden="true"><span>PERSONAL PORTFOLIO</span><i /><small>CUT ON FOLD</small></div>
-          <div className="measuring-tape" aria-hidden="true">
-            {Array.from({ length: 12 }, (_, index) => <span key={index}>{index + 1}</span>)}
-          </div>
           <div className="thread-spool" aria-hidden="true"><span /></div>
           <div className="pin-cushion" aria-hidden="true"><i /><i /><i /></div>
           <figure className="pinned-photo">
@@ -52,6 +49,9 @@ export default function Home() {
           <div className="board-copy">
             <p className="section-label">MY WORKING THREAD</p>
             <h2>把用户需求、产品体验与运营增长，<em>缝在一起。</em></h2>
+            <div className="measuring-tape" aria-hidden="true">
+              {Array.from({ length: 12 }, (_, index) => <span key={index}>{index + 1}</span>)}
+            </div>
             <p>这张工作台不是成品展柜，而是我的思考与实践正在发生的地方。</p>
           </div>
           <nav className="fabric-navigation" aria-label="网站板块">
