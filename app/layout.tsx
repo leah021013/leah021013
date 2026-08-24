@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const origin = `${protocol}://${host}`;
   const title = "李梓慧的个人打样间";
-  const description = "产品运营与产品经理方向个人作品集，用内容、数据与 AI 把洞察变成可验证的体验。";
+  const description = "产品运营方向个人作品集，用内容、数据与 AI 把洞察变成可验证的体验。";
 
   return {
     metadataBase: new URL(origin),
