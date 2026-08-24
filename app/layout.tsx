@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { Geist, Geist_Mono } from "next/font/google";
-import "@fontsource/noto-sans-sc/chinese-simplified-400.css";
 import "@fontsource/noto-serif-sc/chinese-simplified-400.css";
 import "./globals.css";
 
