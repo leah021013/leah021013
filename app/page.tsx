@@ -79,7 +79,14 @@ export default function Home() {
                 )}
                 {swatch.id === "experience-preview" && (
                   <span className="experience-outline" aria-hidden="true">
-                    <span><i className="experience-icon icon-work" /><b>01</b> 实习经历</span>
+                    <span className="internship-entry">
+                      <i className="experience-icon icon-work" /><b>01</b> 实习经历
+                      <small className="internship-list">
+                        <span><time>2026.05–2026.08</time><em>咪咕视讯</em><i>产品运营实习生</i></span>
+                        <span><time>2026.01–2026.04</time><em>炫图 AI</em><i>产品运营实习生</i></span>
+                        <span><time>2024.01–2024.03</time><em>宁波黑蚁设计</em><i>工业设计师实习生</i></span>
+                      </small>
+                    </span>
                     <span><i className="experience-icon icon-campus" /><b>02</b> 校园经历</span>
                   </span>
                 )}
