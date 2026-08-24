@@ -66,7 +66,7 @@ export default function AboutPage() {
 
           <section className="profile-copy">
             <p className="profile-kicker"><span /> HELLO / 你好，很高兴认识你</p>
-            <h1>Hi，<br />我是李梓慧。</h1>
+            <h1>Hi，<br />我是李梓慧</h1>
             <p className="profile-role">PRODUCT OPERATIONS <i /> 产品运营</p>
             <p className="profile-statement">我喜欢从用户需求出发，把复杂问题梳理清楚，用内容策划、数据复盘与协作推进，让好产品真正被看见、被理解、被使用。</p>
             <div className="profile-tags" aria-label="能力标签">
