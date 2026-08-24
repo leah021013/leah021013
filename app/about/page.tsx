@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
+import PhotoCarousel from "./PhotoCarousel";
 
 const profileTags = ["用户洞察", "内容策划", "数据复盘", "AI 工具", "跨团队协作", "工业设计背景"];
-
-const photoSamples = [
-  { number: "01", note: "生活中的我" },
-  { number: "02", note: "工作状态" },
-  { number: "03", note: "校园片段" },
-  { number: "04", note: "手作时刻" },
-];
 
 export const metadata: Metadata = {
   title: "个人简介 | 李梓慧的个人打样间",
@@ -45,24 +39,7 @@ export default function AboutPage() {
         </header>
 
         <div className="profile-workspace">
-          <section className="photo-sample-book" aria-label="个人照片样片册">
-            <div className="sample-book-label">
-              <span>PHOTO SAMPLES</span>
-              <small>左右滑动查看 · 照片待添加</small>
-            </div>
-            <div className="photo-track">
-              {photoSamples.map((photo) => (
-                <figure className="photo-placeholder" id={`photo-${photo.number}`} key={photo.number}>
-                  <span className="photo-corner">SAMPLE {photo.number}</span>
-                  <div className="photo-empty-mark" aria-hidden="true"><i /><i /></div>
-                  <figcaption>{photo.note}<small>PHOTO TO BE ADDED</small></figcaption>
-                </figure>
-              ))}
-            </div>
-            <div className="photo-pagination" aria-label="选择照片">
-              {photoSamples.map((photo) => <a href={`#photo-${photo.number}`} key={photo.number}>{photo.number}</a>)}
-            </div>
-          </section>
+          <PhotoCarousel />
 
           <section className="profile-copy">
             <p className="profile-kicker"><span /> HELLO / 你好，很高兴认识你</p>
