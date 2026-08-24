@@ -31,7 +31,7 @@ export default function AboutPage() {
           </a>
           <nav className="profile-nav" aria-label="网站主导航">
             <a className="is-active" href="/about" aria-current="page">个人简介</a>
-            <a href="/#experience-preview">经历</a>
+            <a href="/experience">经历</a>
             <a href="/#works-preview">作品</a>
             <a href="/#off-duty-preview">爱好</a>
           </nav>

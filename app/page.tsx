@@ -5,7 +5,11 @@ const swatches = [
   { id: "off-duty-preview", number: "04", title: "爱好", english: "OFF DUTY", note: "打开我的缝纫抽屉。", preview: "发圈、化妆包和一些不太完美但很有生命力的小作品，也记录从布料到成品的过程。", className: "swatch-hobby" },
 ];
 
-const swatchHref = (id: string) => id === "profile-preview" ? "/about" : `#${id}`;
+const swatchHref = (id: string) => {
+  if (id === "profile-preview") return "/about";
+  if (id === "experience-preview") return "/experience";
+  return `#${id}`;
+};
 
 export default function Home() {
   return (
