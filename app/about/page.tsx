@@ -59,11 +59,37 @@ export default function AboutPage() {
         <a className="continue-scroll" href="#next-profile"><span>继续下滑，探索更多</span><i>↓</i></a>
       </section>
 
-      <section className="profile-next-placeholder" id="next-profile" aria-label="个人简介下一部分预留区域">
-        <span>02 / NEXT SAMPLE</span>
-        <h2>下一块布样，<br />等待继续打版。</h2>
-        <p>这里已经为个人简介的下一部分留好位置。下一轮，我们再一起决定它要讲什么。</p>
-        <a href="#profile-top">返回顶部 ↑</a>
+      <section className="education-section" id="next-profile" aria-labelledby="education-title">
+        <div className="education-heading">
+          <p>02 / LEARNING COORDINATES</p>
+          <h2 id="education-title">我的学习坐标</h2>
+          <span>从设计出发，在产品与用户之间继续探索。</span>
+        </div>
+        <div className="education-route">
+          <div className="route-line" aria-hidden="true" />
+          <i className="location-pin pin-ningbo" aria-hidden="true" />
+          <i className="location-pin pin-ecust" aria-hidden="true" />
+
+          <article className="education-card education-card-ningbo">
+            <figure><img src="/images/education/ningbo-university.png" alt="宁波大学校门" /></figure>
+            <div className="education-card-copy">
+              <div className="education-card-meta"><time>2021.09—2025.06</time><span>01 / UNDERGRADUATE</span></div>
+              <div className="education-card-title"><h3>宁波大学</h3><b>双一流</b></div>
+              <p className="education-major">工业设计（本科）</p>
+              <p className="education-courses"><b>相关课程</b>设计管理、设计信息研究、产品整合创新设计、人机工程研究、设计原理、论文写作</p>
+            </div>
+          </article>
+
+          <article className="education-card education-card-ecust">
+            <figure><img src="/images/education/ecust.png" alt="华东理工大学校门" /></figure>
+            <div className="education-card-copy">
+              <div className="education-card-meta"><time>2025.09—至今</time><span>02 / POSTGRADUATE</span></div>
+              <div className="education-card-title"><h3>华东理工大学</h3><b>211</b></div>
+              <p className="education-major">工业设计工程（硕士）</p>
+              <p className="education-courses"><b>相关课程</b>用户研究、服务设计、界面设计、产品商业规划、健康产品设计与开发、品牌形象设计</p>
+            </div>
+          </article>
+        </div>
       </section>
 
       <aside className="contact-modal" id="contact-modal" aria-label="联系李梓慧">
