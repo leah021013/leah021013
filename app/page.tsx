@@ -5,6 +5,8 @@ const swatches = [
   { id: "off-duty-preview", number: "04", title: "爱好", english: "OFF DUTY", note: "打开我的缝纫抽屉。", preview: "发圈、化妆包和一些不太完美但很有生命力的小作品，也记录从布料到成品的过程。", className: "swatch-hobby" },
 ];
 
+const swatchHref = (id: string) => id === "profile-preview" ? "/about" : `#${id}`;
+
 export default function Home() {
   return (
     <main className="atelier-page">
@@ -38,7 +40,7 @@ export default function Home() {
           <section className="material-legend" aria-label="网站板块图例">
             <p className="section-label">MATERIAL INDEX</p>
             {swatches.map((swatch) => (
-              <a href={`#${swatch.id}`} key={swatch.id}>
+              <a href={swatchHref(swatch.id)} key={swatch.id}>
                 <span className={`legend-chip ${swatch.className}`} aria-hidden="true" />
                 <span>{swatch.number}</span><span>{swatch.title}</span>
               </a>
@@ -71,7 +73,7 @@ export default function Home() {
           </div>
           <nav className="fabric-navigation" aria-label="网站板块">
             {swatches.map((swatch) => (
-              <a className={`fabric-swatch ${swatch.className}`} href={`#${swatch.id}`} key={swatch.id}>
+              <a className={`fabric-swatch ${swatch.className}`} href={swatchHref(swatch.id)} key={swatch.id}>
                 <span className="swatch-stitch" aria-hidden="true" />
                 <span className="swatch-number">{swatch.number}</span>
                 {swatch.id === "profile-preview" && (
