@@ -20,6 +20,21 @@ export default function Home() {
             <p className="role-line">产品运营 · 产品经理</p>
             <p>我习惯从用户出发，把需求理清、把产品讲明白，再用内容与运营让它真正被看见。</p>
           </section>
+          <section className="contact-card" aria-label="基本信息与联系方式">
+            <div className="contact-facts">
+              <p><b>意向实习期</b><span>6个月</span></p>
+              <p><b>意向岗位</b><span>产品运营</span></p>
+              <p><b>年龄</b><span>23</span></p>
+              <p><b>Base</b><span>上海</span></p>
+              <p><b>电话</b><a href="tel:13994207205">13994207205</a></p>
+              <p><b>邮箱</b><a href="mailto:752628681@qq.com">752628681@qq.com</a></p>
+              <p><b>微信</b><span>Leah99802</span></p>
+            </div>
+            <figure className="wechat-code">
+              <img src="/images/wechat-qr.png" alt="李梓慧的微信二维码" />
+              <figcaption>SCAN TO CONNECT</figcaption>
+            </figure>
+          </section>
           <section className="material-legend" aria-label="网站板块图例">
             <p className="section-label">MATERIAL INDEX</p>
             {swatches.map((swatch) => (
@@ -69,9 +84,9 @@ export default function Home() {
                 )}
                 {swatch.id === "works-preview" && (
                   <span className="works-strip" aria-hidden="true">
-                    <img src="/images/portfolio/lets-cook.jpg" alt="" />
-                    <img src="/images/portfolio/brand-ip.jpg" alt="" />
-                    <img src="/images/portfolio/boxing-app.jpg" alt="" />
+                    <span><b>01 <i>LET&apos;S COOK</i></b><img src="/images/portfolio/lets-cook.jpg" alt="" /></span>
+                    <span><b>02 <i>BRAND IP</i></b><img src="/images/portfolio/brand-ip.jpg" alt="" /></span>
+                    <span><b>03 <i>BOXING APP</i></b><img src="/images/portfolio/boxing-app.jpg" alt="" /></span>
                   </span>
                 )}
                 <span className="swatch-title">{swatch.title}</span>
