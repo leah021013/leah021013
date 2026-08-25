@@ -1,5 +1,6 @@
 import type { WorkRecord } from "./worksData";
 import { workRecords } from "./worksData";
+import SocialMediaShowcase from "./SocialMediaShowcase";
 
 export default function WorkDetail({ record }: { record: WorkRecord }) {
   return (
@@ -23,9 +24,9 @@ export default function WorkDetail({ record }: { record: WorkRecord }) {
             ))}
           </aside>
 
-          <article className={`work-detail-content ${record.gallery?.length ? "has-gallery" : ""}`}>
+          <article className={`work-detail-content ${record.gallery?.length ? "has-gallery" : ""} ${record.theme === "social" ? "has-social" : ""}`}>
             <div className="work-detail-title"><p>{record.english} / WORK SAMPLE</p><h1>{record.title}</h1><span>{record.description}</span></div>
-            {record.gallery?.length ? (
+            {record.theme === "social" ? <SocialMediaShowcase /> : record.gallery?.length ? (
               <div className="work-detail-gallery" aria-label={`${record.title}作品图片，共 ${record.gallery.length} 页`}>
                 {record.gallery.map((image, index) => (
                   <figure key={image}>
