@@ -72,12 +72,12 @@ export default function SocialMediaShowcase() {
         <div className="social-phone-column">
           <div className="social-phone-copy">
             <p>CONTENT FEED / 代表内容</p>
-            <span>点击帖子，查看完整视频</span>
+            <span>上下滑动并点击帖子</span>
           </div>
           <div className="social-phone" aria-label="可交互的社媒帖子手机界面">
             <div className="social-phone-notch" aria-hidden="true" />
             <div className="social-phone-header"><b>葡萄柠檬茶</b><span>炫图 AI 内容实验室</span></div>
-            <div className="social-post-grid">
+            <div className="social-post-grid" tabIndex={0} aria-label="可上下滑动的代表内容列表">
               {posts.map((post, index) => (
                 <button type="button" onClick={() => openPost(index)} key={post.src} aria-label={`播放：${post.label}`}>
                   <video src={`${post.src}#t=0.1`} muted playsInline preload="metadata" aria-hidden="true" />
