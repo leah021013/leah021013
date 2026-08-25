@@ -8,6 +8,7 @@ const swatches = [
 const swatchHref = (id: string) => {
   if (id === "profile-preview") return "/about";
   if (id === "experience-preview") return "/experience";
+  if (id === "works-preview") return "/works";
   return `#${id}`;
 };
 

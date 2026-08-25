@@ -1,0 +1,34 @@
+import type { WorkRecord } from "./worksData";
+import { workRecords } from "./worksData";
+
+export default function WorkDetail({ record }: { record: WorkRecord }) {
+  return (
+    <main className={`profile-page work-detail-page work-detail-${record.theme}`}>
+      <section className="work-detail-screen">
+        <header className="profile-header">
+          <a className="profile-brand" href="/" aria-label="返回首页"><span>LZH / SAMPLE ROOM</span><strong>李梓慧的个人打样间</strong></a>
+          <nav className="profile-nav" aria-label="网站主导航">
+            <a href="/about">个人简介</a><a href="/experience">经历</a><a className="is-active" href="/works" aria-current="page">作品</a><a href="/#off-duty-preview">爱好</a>
+          </nav>
+          <a className="profile-close" href="/" aria-label="关闭作品详情并返回首页">×</a>
+        </header>
+
+        <div className="work-detail-layout">
+          <aside className="work-detail-index" aria-label="作品分类">
+            <a className="work-detail-back" href="/works">← 返回全部作品</a>
+            {workRecords.map((item) => (
+              <a className={`work-detail-thumb ${item.slug === record.slug ? "is-current" : ""}`} href={`/works/${item.slug}`} key={item.slug} aria-current={item.slug === record.slug ? "page" : undefined}>
+                <img src={item.image} alt="" /><span><b>{item.number}</b><strong>{item.title}</strong><small>{item.english}</small></span>
+              </a>
+            ))}
+          </aside>
+
+          <article className="work-detail-content">
+            <div className="work-detail-title"><p>{record.english} / WORK SAMPLE</p><h1>{record.title}</h1><span>{record.description}</span></div>
+            <div className="work-detail-empty" aria-label={`${record.title}内容区域，后续补充`} />
+          </article>
+        </div>
+      </section>
+    </main>
+  );
+}
