@@ -71,7 +71,7 @@ export default function AboutPage() {
           <i className="location-pin pin-ecust" aria-hidden="true" />
 
           <article className="education-card education-card-ningbo">
-            <figure><img src="/images/education/ningbo-university.png" alt="宁波大学校门" /></figure>
+            <figure><img src="/images/education/ningbo-university.webp" alt="宁波大学校门" /></figure>
             <div className="education-card-copy">
               <div className="education-card-meta"><time>2021.09—2025.06</time><span>01 / UNDERGRADUATE</span></div>
               <div className="education-card-title"><h3>宁波大学</h3><b>双一流</b></div>
@@ -81,7 +81,7 @@ export default function AboutPage() {
           </article>
 
           <article className="education-card education-card-ecust">
-            <figure><img src="/images/education/ecust.png" alt="华东理工大学校门" /></figure>
+            <figure><img src="/images/education/ecust.webp" alt="华东理工大学校门" /></figure>
             <div className="education-card-copy">
               <div className="education-card-meta"><time>2025.09—至今</time><span>02 / POSTGRADUATE</span></div>
               <div className="education-card-title"><h3>华东理工大学</h3><b>211</b></div>

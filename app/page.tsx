@@ -82,7 +82,7 @@ export default function Home() {
                 <span className="swatch-stitch" aria-hidden="true" />
                 <span className="swatch-number">{swatch.number}</span>
                 {swatch.id === "profile-preview" && (
-                  <span className="profile-mini-photo"><img src="/images/profile-photo.png" alt="" /></span>
+                  <span className="profile-mini-photo"><img src="/images/profile-photo.webp" alt="" /></span>
                 )}
                 {swatch.id === "experience-preview" && (
                   <span className="experience-outline" aria-hidden="true">

@@ -26,8 +26,8 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(origin),
     title,
     description,
-    openGraph: { title, description, images: [`${origin}/og.png`], type: "website" },
-    twitter: { card: "summary_large_image", title, description, images: [`${origin}/og.png`] },
+    openGraph: { title, description, images: [`${origin}/og.webp`], type: "website" },
+    twitter: { card: "summary_large_image", title, description, images: [`${origin}/og.webp`] },
   };
 }
 
