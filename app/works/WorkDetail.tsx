@@ -23,9 +23,18 @@ export default function WorkDetail({ record }: { record: WorkRecord }) {
             ))}
           </aside>
 
-          <article className="work-detail-content">
+          <article className={`work-detail-content ${record.gallery?.length ? "has-gallery" : ""}`}>
             <div className="work-detail-title"><p>{record.english} / WORK SAMPLE</p><h1>{record.title}</h1><span>{record.description}</span></div>
-            <div className="work-detail-empty" aria-label={`${record.title}内容区域，后续补充`} />
+            {record.gallery?.length ? (
+              <div className="work-detail-gallery" aria-label={`${record.title}作品图片，共 ${record.gallery.length} 页`}>
+                {record.gallery.map((image, index) => (
+                  <figure key={image}>
+                    <img src={image} alt={`${record.title}第 ${index + 1} 页`} loading={index === 0 ? "eager" : "lazy"} />
+                    <figcaption>{String(index + 1).padStart(2, "0")} / {String(record.gallery?.length).padStart(2, "0")}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            ) : <div className="work-detail-empty" aria-label={`${record.title}内容区域，后续补充`} />}
           </article>
         </div>
       </section>

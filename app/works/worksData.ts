@@ -6,6 +6,7 @@ export type WorkRecord = {
   note: string;
   description: string;
   image: string;
+  gallery?: string[];
   theme: "portfolio" | "social" | "vibe";
 };
 
@@ -13,11 +14,12 @@ export const workRecords: WorkRecord[] = [
   {
     slug: "portfolio",
     number: "01",
-    title: "本科作品集",
-    english: "UNDERGRADUATE PORTFOLIO",
-    note: "工业设计项目与研究",
-    description: "本科阶段的工业设计作品、用户研究与产品方案记录。",
+    title: "UI&工业设计作品集",
+    english: "UI & INDUSTRIAL DESIGN PORTFOLIO",
+    note: "UI / 工业设计项目与研究",
+    description: "UI、工业设计、用户研究与品牌视觉项目合集。",
     image: "/images/works/portfolio-embroidery.png",
+    gallery: [3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,34,35].map((number) => `/images/works/portfolio/${number}.jpg`),
     theme: "portfolio",
   },
   {
