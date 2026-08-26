@@ -53,7 +53,7 @@ export default function ExperiencePage() {
             <a href="/about">个人简介</a>
             <a className="is-active" href="/experience" aria-current="page">经历</a>
             <a href="/works">作品</a>
-            <a href="/#off-duty-preview">爱好</a>
+            <a href="/skills-hobbies">能力&amp;爱好</a>
           </nav>
           <a className="profile-close" href="/" aria-label="关闭经历页面并返回首页">×</a>
         </header>

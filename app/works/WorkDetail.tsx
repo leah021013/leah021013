@@ -9,7 +9,7 @@ export default function WorkDetail({ record }: { record: WorkRecord }) {
         <header className="profile-header">
           <a className="profile-brand" href="/" aria-label="返回首页"><span>LZH / SAMPLE ROOM</span><strong>李梓慧的个人打样间</strong></a>
           <nav className="profile-nav" aria-label="网站主导航">
-            <a href="/about">个人简介</a><a href="/experience">经历</a><a className="is-active" href="/works" aria-current="page">作品</a><a href="/#off-duty-preview">爱好</a>
+            <a href="/about">个人简介</a><a href="/experience">经历</a><a className="is-active" href="/works" aria-current="page">作品</a><a href="/skills-hobbies">能力&amp;爱好</a>
           </nav>
           <a className="profile-close" href="/" aria-label="关闭作品详情并返回首页">×</a>
         </header>

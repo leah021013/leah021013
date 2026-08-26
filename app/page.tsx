@@ -2,13 +2,14 @@ const swatches = [
   { id: "profile-preview", number: "01", title: "个人简介", english: "ABOUT ME", note: "认识我，以及我如何理解产品、内容与用户。", preview: "产品运营方向，工业设计背景。这里会放个人信息、能力关键词与我的工作方式。", className: "swatch-profile" },
   { id: "experience-preview", number: "02", title: "经历", english: "EXPERIENCE", note: "实习经历与校园经历。", preview: "把经历做成一份可以展开的版型：做过什么、如何推进，以及从中学到了什么。", className: "swatch-experience" },
   { id: "works-preview", number: "03", title: "作品", english: "SELECTED WORKS", note: "炫图 AI、本科作品与网站共创记录。", preview: "作品会按项目目标、我的行动和结果来呈现，重点展示炫图 AI 社媒运营与本科作品集。", className: "swatch-works" },
-  { id: "off-duty-preview", number: "04", title: "爱好", english: "OFF DUTY", note: "打开我的缝纫抽屉。", preview: "发圈、化妆包和一些不太完美但很有生命力的小作品，也记录从布料到成品的过程。", className: "swatch-hobby" },
+  { id: "off-duty-preview", number: "04", title: "能力&爱好", english: "SKILLS & HOBBIES", note: "能力卡牌与我的缝纫抽屉。", preview: "从产品运营能力到缝纫手作，看看我的专业方法与生活中的耐心、审美和动手能力。", className: "swatch-hobby" },
 ];
 
 const swatchHref = (id: string) => {
   if (id === "profile-preview") return "/about";
   if (id === "experience-preview") return "/experience";
   if (id === "works-preview") return "/works";
+  if (id === "off-duty-preview") return "/skills-hobbies";
   return `#${id}`;
 };
 
