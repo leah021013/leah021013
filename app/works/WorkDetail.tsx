@@ -1,6 +1,7 @@
 import type { WorkRecord } from "./worksData";
 import { workRecords } from "./worksData";
 import SocialMediaShowcase from "./SocialMediaShowcase";
+import VibeCodingShowcase from "./VibeCodingShowcase";
 
 export default function WorkDetail({ record }: { record: WorkRecord }) {
   return (
@@ -24,9 +25,9 @@ export default function WorkDetail({ record }: { record: WorkRecord }) {
             ))}
           </aside>
 
-          <article className={`work-detail-content ${record.gallery?.length ? "has-gallery" : ""} ${record.theme === "social" ? "has-social" : ""}`}>
+          <article className={`work-detail-content ${record.gallery?.length ? "has-gallery" : ""} ${record.theme === "social" ? "has-social" : ""} ${record.theme === "vibe" ? "has-vibe" : ""}`}>
             <div className="work-detail-title"><p>{record.english} / WORK SAMPLE</p><h1>{record.title}</h1><span>{record.description}</span></div>
-            {record.theme === "social" ? <SocialMediaShowcase /> : record.gallery?.length ? (
+            {record.theme === "social" ? <SocialMediaShowcase /> : record.theme === "vibe" ? <VibeCodingShowcase /> : record.gallery?.length ? (
               <div className="work-detail-gallery" aria-label={`${record.title}作品图片，共 ${record.gallery.length} 页`}>
                 {record.gallery.map((image, index) => (
                   <figure key={image}>
