@@ -66,11 +66,11 @@ export default function SkillsHobbiesPage() {
         ) : (
           <section className="hobby-board" aria-label="缝纫爱好与手工作品">
             <span className="hobby-book-spine" aria-hidden="true" />
-            <figure className="hobby-photo hobby-photo-main"><img src="/images/sewing/sewing-collection.jpg" alt="李梓慧制作的发圈、化妆包和布艺手工作品合集" /><figcaption>MY HANDMADE COLLECTION <span>把喜欢的布料，变成可以每天使用的小物。</span></figcaption></figure>
-            <article className="hobby-note hobby-note-intro"><p>OFF DUTY / SEWING</p><h2>一针一线，也是我的工作方式。</h2><span>从选布、量尺寸、打版，到缝合和返工，我享受把脑海里的想法慢慢变成一件真正能用的小东西。</span><div><b>耐心与细节</b><b>从想法到成品</b><b>愿意拆掉重来</b></div></article>
+            <figure className="hobby-photo hobby-photo-main"><img src="/images/sewing/bow-and-scrunchies.jpg" alt="蝴蝶结与发圈手工作品" /><figcaption>DETAIL SAMPLE / 02 <span>从布料搭配到成品细节，都由我亲手完成。</span></figcaption></figure>
+            <article className="hobby-note hobby-note-intro"><p>OFF DUTY / SEWING</p><h2>一针一线，也是我的工作方式。</h2><span>从选布、量尺寸、打版，到缝合和返工，我享受把脑海里的想法慢慢变成一件真正能用的小东西。</span><div><b>耐心与细节</b><b>执行与落地</b><b>复盘与迭代</b></div></article>
             <figure className="hobby-photo hobby-photo-process"><img src="/images/sewing/scrunchie-process-2.jpg" alt="格纹蕾丝发圈的制作过程" /><figcaption>PROCESS SAMPLE / 01</figcaption></figure>
-            <figure className="hobby-photo hobby-photo-bow"><img src="/images/sewing/bow-and-scrunchies.jpg" alt="蝴蝶结与发圈手工作品" /><figcaption>DETAIL SAMPLE / 02</figcaption></figure>
-            <article className="hobby-note hobby-note-traits"><div><small>01 / PATIENCE</small><h3>耐心与细节</h3><p>针脚不会替人说谎。把每一个边角处理好，是对结果最直接的负责。</p></div><div><small>02 / MAKE IT REAL</small><h3>把想法做出来</h3><p>比起只停留在想象里，我更喜欢动手试一次，让模糊的念头变成看得见、摸得到的成品。</p></div><div><small>03 / TRY AGAIN</small><h3>愿意拆掉重来</h3><p>缝歪了就拆线，尺寸不合适就重做。返工不是失败，而是离“更合适”再近一点。</p></div></article>
+            <figure className="hobby-photo hobby-photo-bow"><img src="/images/sewing/sewing-collection.jpg" alt="李梓慧制作的发圈、化妆包和布艺手工作品合集" /><figcaption>MY HANDMADE COLLECTION</figcaption></figure>
+            <article className="hobby-note hobby-note-traits"><div><small>01 / PATIENCE</small><h3>耐心与细节</h3><p>针脚不会替人说谎。把每一个边角处理好，是对结果最直接的负责。</p></div><div><small>02 / EXECUTION</small><h3>执行与落地</h3><p>习惯把想法拆成清晰步骤，边做边验证，让计划最终成为可用、可交付的结果。</p></div><div><small>03 / ITERATION</small><h3>复盘与迭代</h3><p>遇到偏差会及时回看原因、调整方案；不回避返工，用下一版回应真实问题。</p></div></article>
           </section>
         )}
       </section>
