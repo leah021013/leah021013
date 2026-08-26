@@ -9,6 +9,7 @@ const stages = [
     english: "DEFINE",
     text: "围绕产品运营求职目标，把传统简历拆成个人简介、经历、作品、能力与爱好四条浏览路径，并先确定 HR 最需要看到的信息顺序。",
     proof: ["岗位目标", "内容优先级", "页面结构"],
+    trace: ["传统简历信息多、重点不够突出", "先让 HR 看经历，再逐层补充作品与个人特质", "4 条清晰的浏览路径"],
   },
   {
     number: "02",
@@ -16,6 +17,7 @@ const stages = [
     english: "DESIGN",
     text: "从文件夹与缝纫两个灵感出发，逐步统一为莫兰迪布样、锯齿裁边、打样间和手账本，让视觉概念服务于个人叙事。",
     proof: ["情绪板", "视觉语言", "信息层级"],
+    trace: ["怎样让网站有记忆点又不显得像设计作品集", "用缝纫隐喻持续打样，把色彩控制在低饱和范围", "一套统一的布样视觉语言"],
   },
   {
     number: "03",
@@ -23,6 +25,7 @@ const stages = [
     english: "BUILD",
     text: "把想法转成可操作的页面：卡牌展开、照片滑动、视频弹窗默认静音、详情跳转与固定导航，都先做出可用版本再判断。",
     proof: ["可交互原型", "响应式页面", "真实内容"],
+    trace: ["静态页面不足以展示真实的使用体验", "优先实现影响浏览路径的关键交互", "可点击、可滑动、可播放的网站原型"],
   },
   {
     number: "04",
@@ -30,6 +33,7 @@ const stages = [
     english: "ITERATE",
     text: "根据每一次真实浏览截图，持续调整比例、字号、层级、文案与内容顺序；不是一次生成结束，而是反复提出反馈、验收并上线。",
     proof: ["问题识别", "反馈表达", "上线验收"],
+    trace: ["生成的第一版并不等于最终可用", "用浏览截图定位具体问题，再给出可执行的修改要求", "持续更新的线上版本"],
   },
 ];
 
@@ -72,9 +76,14 @@ export default function VibeCodingShowcase() {
         </div>
 
         <article className="vibe-stage-detail" key={stage.number}>
-          <div><small>{stage.number} / {stage.english}</small><h2>{stage.title}</h2></div>
+          <div className="vibe-stage-title"><small>{stage.number} / {stage.english}</small><h2>{stage.title}</h2></div>
           <p>{stage.text}</p>
-          <div>{stage.proof.map((item) => <span key={item}>{item}</span>)}</div>
+          <div className="vibe-stage-tags">{stage.proof.map((item) => <span key={item}>{item}</span>)}</div>
+          <div className="vibe-stage-trace" aria-label={`${stage.title}的决策过程`}>
+            {stage.trace.map((item, index) => (
+              <div key={item}><small>{["PROBLEM", "DECISION", "OUTPUT"][index]}</small><b>{["面对的问题", "我的判断", "实际产出"][index]}</b><span>{item}</span></div>
+            ))}
+          </div>
         </article>
 
         <div className="vibe-role-split">
