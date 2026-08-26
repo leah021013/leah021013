@@ -12,9 +12,9 @@ const abilities = [
 ];
 
 const cardPositions = [
-  { left: "2%", top: "4%", rotate: "-3deg" }, { left: "35%", top: "0%", rotate: "1.4deg" },
-  { left: "68%", top: "5%", rotate: "3deg" }, { left: "4%", top: "53%", rotate: "2deg" },
-  { left: "36%", top: "49%", rotate: "-1.6deg" }, { left: "69%", top: "54%", rotate: "-2.6deg" },
+  { left: "0%", top: "22%", rotate: "-7deg" }, { left: "16.2%", top: "15%", rotate: "-4deg" },
+  { left: "32.4%", top: "10%", rotate: "-1.5deg" }, { left: "48.6%", top: "10%", rotate: "1.5deg" },
+  { left: "64.8%", top: "15%", rotate: "4deg" }, { left: "81%", top: "22%", rotate: "7deg" },
 ];
 
 export default function SkillsHobbiesPage() {
@@ -65,11 +65,12 @@ export default function SkillsHobbiesPage() {
           </section>
         ) : (
           <section className="hobby-board" aria-label="缝纫爱好与手工作品">
+            <span className="hobby-book-spine" aria-hidden="true" />
             <figure className="hobby-photo hobby-photo-main"><img src="/images/sewing/sewing-collection.jpg" alt="李梓慧制作的发圈、化妆包和布艺手工作品合集" /><figcaption>MY HANDMADE COLLECTION <span>把喜欢的布料，变成可以每天使用的小物。</span></figcaption></figure>
-            <article className="hobby-note hobby-note-intro"><p>OFF DUTY / SEWING</p><h2>一针一线，也是我的工作方式。</h2><span>从选布、量尺寸、打版，到缝合和返工，缝纫让我习惯先做一版，再在真实使用中发现问题。</span><div><b>耐心</b><b>审美判断</b><b>动手验证</b><b>持续迭代</b></div></article>
+            <article className="hobby-note hobby-note-intro"><p>OFF DUTY / SEWING</p><h2>一针一线，也是我的工作方式。</h2><span>从选布、量尺寸、打版，到缝合和返工，我享受把脑海里的想法慢慢变成一件真正能用的小东西。</span><div><b>耐心与细节</b><b>从想法到成品</b><b>愿意拆掉重来</b></div></article>
             <figure className="hobby-photo hobby-photo-process"><img src="/images/sewing/scrunchie-process-2.jpg" alt="格纹蕾丝发圈的制作过程" /><figcaption>PROCESS SAMPLE / 01</figcaption></figure>
             <figure className="hobby-photo hobby-photo-bow"><img src="/images/sewing/bow-and-scrunchies.jpg" alt="蝴蝶结与发圈手工作品" /><figcaption>DETAIL SAMPLE / 02</figcaption></figure>
-            <article className="hobby-note hobby-note-traits"><div><small>01 / PATIENCE</small><h3>耐心与细节</h3><p>针脚不会替人说谎。把每一个边角处理好，是对结果最直接的负责。</p></div><div><small>02 / ITERATION</small><h3>做完，还要再用一用</h3><p>尺寸不合适就拆掉重来；真正好用，往往来自多一次试验和修改。</p></div><div><small>03 / AESTHETICS</small><h3>让实用也有一点趣味</h3><p>在颜色、纹理和功能之间找平衡，是我很享受的一种判断练习。</p></div></article>
+            <article className="hobby-note hobby-note-traits"><div><small>01 / PATIENCE</small><h3>耐心与细节</h3><p>针脚不会替人说谎。把每一个边角处理好，是对结果最直接的负责。</p></div><div><small>02 / MAKE IT REAL</small><h3>把想法做出来</h3><p>比起只停留在想象里，我更喜欢动手试一次，让模糊的念头变成看得见、摸得到的成品。</p></div><div><small>03 / TRY AGAIN</small><h3>愿意拆掉重来</h3><p>缝歪了就拆线，尺寸不合适就重做。返工不是失败，而是离“更合适”再近一点。</p></div></article>
           </section>
         )}
       </section>
