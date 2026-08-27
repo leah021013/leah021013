@@ -1,7 +1,7 @@
 const swatches = [
   { id: "profile-preview", number: "01", title: "个人简介", english: "ABOUT ME", note: "认识我，以及我如何理解产品、内容与用户。", preview: "产品运营方向，工业设计背景。这里会放个人信息、能力关键词与我的工作方式。", className: "swatch-profile" },
-  { id: "experience-preview", number: "02", title: "经历", english: "EXPERIENCE", note: "实习经历与校园经历。", preview: "把经历做成一份可以展开的版型：做过什么、如何推进，以及从中学到了什么。", className: "swatch-experience" },
-  { id: "works-preview", number: "03", title: "作品", english: "SELECTED WORKS", note: "炫图 AI、本科作品与网站共创记录。", preview: "作品会按项目目标、我的行动和结果来呈现，重点展示炫图 AI 社媒运营与本科作品集。", className: "swatch-works" },
+  { id: "experience-preview", number: "02", title: "经历", english: "EXPERIENCE", note: "三段实习经历。", preview: "把经历做成一份可以展开的版型：做过什么、如何推进，以及从中学到了什么。", className: "swatch-experience" },
+  { id: "works-preview", number: "03", title: "作品", english: "SELECTED WORKS", note: "设计、社媒运营与网站共创记录。", preview: "从 UI 与工业设计、社媒运营到 Vibe Coding，呈现我理解问题并推动结果落地的方式。", className: "swatch-works" },
   { id: "off-duty-preview", number: "04", title: "能力&爱好", english: "SKILLS & HOBBIES", note: "能力卡牌与我的缝纫抽屉。", preview: "从产品运营能力到缝纫手作，看看我的专业方法与生活中的耐心、审美和动手能力。", className: "swatch-hobby" },
 ];
 
@@ -24,14 +24,12 @@ export default function Home() {
             <p className="rail-subtitle">Ideas are measured, cut, tested — and made real.</p>
           </header>
           <section className="rail-intro">
-            <p className="section-label">CURRENT ROLE</p>
-            <p className="role-line">产品运营</p>
+            <p className="section-label">MY WORKING METHOD</p>
             <p>我习惯从用户需求出发，拆解运营目标，用内容策划、数据复盘与跨团队协作，推动产品被理解、被使用并持续获得增长。</p>
           </section>
           <section className="contact-card" aria-label="基本信息与联系方式">
             <div className="contact-facts">
               <p><b>意向实习期</b><span>6个月</span></p>
-              <p><b>意向岗位</b><span>产品运营</span></p>
               <p><b>年龄</b><span>23</span></p>
               <p><b>Base</b><span>上海</span></p>
               <p><b>电话</b><a href="tel:13994207205">13994207205</a></p>
@@ -95,15 +93,13 @@ export default function Home() {
                         <span><time>2024.01–2024.03</time><em>宁波黑蚁设计</em><i>工业设计师实习生</i></span>
                       </small>
                     </span>
-                    <span><i className="experience-icon icon-campus" /><b>02</b> 校园经历</span>
                   </span>
                 )}
                 {swatch.id === "works-preview" && (
                   <span className="works-strip" aria-hidden="true">
-                    <span><b>01 <i>LET&apos;S COOK</i></b><img src="/images/portfolio/lets-cook.jpg" alt="" /></span>
-                    <span><b>02 <i>BRAND IP</i></b><img src="/images/portfolio/brand-ip.jpg" alt="" /></span>
-                    <span><b>03 <i>BOXING APP</i></b><img src="/images/portfolio/boxing-app.jpg" alt="" /></span>
-                    <span><b>04 <i>社媒账号</i></b><i className="social-thumb">DY / RED</i></span>
+                    <span><b>01 <i>UI&amp;工业设计作品集</i></b><img src="/images/portfolio/lets-cook.jpg" alt="" /></span>
+                    <span><b>02 <i>社媒运营账号</i></b><i className="social-thumb">DY / RED</i></span>
+                    <span><b>03 <i>Vibe Coding网站实验</i></b><i className="social-thumb">AI / WEB</i></span>
                   </span>
                 )}
                 <span className="swatch-title">{swatch.title}</span>

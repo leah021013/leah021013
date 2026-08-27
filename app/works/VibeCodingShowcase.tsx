@@ -47,7 +47,7 @@ export default function VibeCodingShowcase() {
         <div className="vibe-browser-mock" aria-label="个人网站首页缩略示意">
           <div className="vibe-browser-bar"><span /><span /><span /><b>lizihui-sample-room</b></div>
           <div className="vibe-browser-canvas">
-            <div className="vibe-browser-rail"><small>LZH / SAMPLE ROOM</small><strong>李梓慧的<br />个人打样间</strong><i /><p>产品运营求职作品</p></div>
+            <div className="vibe-browser-rail"><small>LZH / SAMPLE ROOM</small><strong>李梓慧的<br />个人打样间</strong><i /><p>个人网站打样记录</p></div>
             <div className="vibe-browser-fabrics">
               <span className="vibe-fabric vibe-fabric-a">经历</span>
               <span className="vibe-fabric vibe-fabric-b">作品</span>

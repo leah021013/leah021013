@@ -3,12 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 
 const posts = [
-  { src: "/videos/social/video-01.mp4", label: "AI 修图效果展示", stat: "9.4w 赞" },
-  { src: "/videos/social/video-02.mp4", label: "人像氛围感改造", stat: "2.6w 收藏" },
-  { src: "/videos/social/video-03.mp4", label: "一键换装前后对比", stat: "43.6w 播放" },
-  { src: "/videos/social/video-04.mp4", label: "产品功能场景演示", stat: "18.2w 播放" },
-  { src: "/videos/social/video-05.mp4", label: "AI 玩法内容测试", stat: "11.0w 播放" },
-  { src: "/videos/social/video-06.mp4", label: "社媒趋势快速响应", stat: "内容实验" },
+  { src: "/videos/social/video-01.mp4", label: "AI 修图效果展示", views: "281w播放", likes: "9.4w点赞" },
+  { src: "/videos/social/video-02.mp4", label: "人像氛围感改造", views: "43.6w播放", likes: "7k+点赞" },
+  { src: "/videos/social/video-03.mp4", label: "一键换装前后对比", views: "11.0w播放" },
+  { src: "/videos/social/video-04.mp4", label: "产品功能场景演示", views: "15.0w播放" },
+  { src: "/videos/social/video-05.mp4", label: "AI 玩法内容测试", views: "1.4w播放" },
+  { src: "/videos/social/video-06.mp4", label: "社媒趋势快速响应", views: "8k+播放" },
 ];
 
 export default function SocialMediaShowcase() {
@@ -46,14 +46,16 @@ export default function SocialMediaShowcase() {
           </div>
 
           <div className="social-profile-stack" aria-label="抖音与小红书账号主页截图">
-            <figure className="social-profile-card social-profile-douyin">
-              <span>DOUYIN / 抖音</span>
-              <img src="/images/works/social/douyin-profile.webp" alt="葡萄柠檬茶抖音账号主页" />
-            </figure>
-            <figure className="social-profile-card social-profile-xhs">
+            <a className="social-profile-card social-profile-xhs" href="https://xhslink.cn/m/7eCZsUKFo9k" target="_blank" rel="noreferrer" aria-label="打开爱吃双皮奶的小红书主页">
               <span>XIAOHONGSHU / 小红书</span>
               <img src="/images/works/social/xiaohongshu-profile.webp" alt="爱吃双皮奶小红书账号主页" />
-            </figure>
+              <b>进入主页 ↗</b>
+            </a>
+            <a className="social-profile-card social-profile-douyin" href="https://v.douyin.com/qdg3pDUwR6w/" target="_blank" rel="noreferrer" aria-label="打开葡萄柠檬茶的抖音主页">
+              <span>DOUYIN / 抖音</span>
+              <img src="/images/works/social/douyin-profile.webp" alt="葡萄柠檬茶抖音账号主页" />
+              <b>进入主页 ↗</b>
+            </a>
           </div>
 
           <div className="social-metrics" aria-label="社媒运营核心数据">
@@ -82,7 +84,7 @@ export default function SocialMediaShowcase() {
                 <button type="button" onClick={() => openPost(index)} key={post.src} aria-label={`播放：${post.label}`}>
                   <video src={`${post.src}#t=0.1`} muted playsInline preload="metadata" aria-hidden="true" />
                   <span className="social-post-play" aria-hidden="true">▶</span>
-                  <span className="social-post-stat">{post.stat}</span>
+                  <span className="social-post-stat"><b>{post.views}</b>{post.likes && <i>{post.likes}</i>}</span>
                 </button>
               ))}
             </div>
