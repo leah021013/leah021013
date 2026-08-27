@@ -50,7 +50,7 @@ export default function AboutPage() {
               {profileTags.map((tag) => <span key={tag}>{tag}</span>)}
             </div>
             <div className="profile-actions">
-              <a className="resume-button" href="/lizihui-resume.pdf" download="李梓慧-产品运营简历.pdf">下载简历 <span>↓</span></a>
+              <a className="resume-button" href="/lizihui-resume.pdf" download="李梓慧-28届-华东理工大学-实习6个月-立即到岗.pdf">下载简历 <span>↓</span></a>
               <a className="contact-button" href="#contact-modal">联系我 <span>↗</span></a>
             </div>
           </section>

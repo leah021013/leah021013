@@ -48,12 +48,12 @@ export default function SocialMediaShowcase() {
           <div className="social-profile-stack" aria-label="抖音与小红书账号主页截图">
             <a className="social-profile-card social-profile-xhs" href="https://xhslink.cn/m/7eCZsUKFo9k" target="_blank" rel="noreferrer" aria-label="打开爱吃双皮奶的小红书主页">
               <span>XIAOHONGSHU / 小红书</span>
-              <img src="/images/works/social/xiaohongshu-profile.webp" alt="爱吃双皮奶小红书账号主页" />
+              <img src="/images/works/social/xiaohongshu-profile-new.jpg" alt="爱吃双皮奶小红书账号主页" />
               <b>进入主页 ↗</b>
             </a>
             <a className="social-profile-card social-profile-douyin" href="https://v.douyin.com/qdg3pDUwR6w/" target="_blank" rel="noreferrer" aria-label="打开葡萄柠檬茶的抖音主页">
               <span>DOUYIN / 抖音</span>
-              <img src="/images/works/social/douyin-profile.webp" alt="葡萄柠檬茶抖音账号主页" />
+              <img src="/images/works/social/douyin-profile-new.jpg" alt="葡萄柠檬茶抖音账号主页" />
               <b>进入主页 ↗</b>
             </a>
           </div>
@@ -99,15 +99,21 @@ export default function SocialMediaShowcase() {
           <div className="social-video-dialog" onMouseDown={(event) => event.stopPropagation()}>
             <button className="social-video-close" type="button" onClick={() => setActivePost(null)} aria-label="关闭视频">×</button>
             <div className="social-video-heading"><span>POST {String(activePost + 1).padStart(2, "0")}</span><strong>{posts[activePost].label}</strong></div>
-            <video
-              ref={videoRef}
-              src={posts[activePost].src}
-              autoPlay
-              muted={isMuted}
-              playsInline
-              controls
-              onVolumeChange={(event) => setIsMuted(event.currentTarget.muted)}
-            />
+            <div className="social-video-stage">
+              <video
+                ref={videoRef}
+                src={posts[activePost].src}
+                autoPlay
+                muted={isMuted}
+                playsInline
+                controls
+                onVolumeChange={(event) => setIsMuted(event.currentTarget.muted)}
+              />
+              <div className="social-video-overlay-stats" aria-label="该视频数据">
+                <b>{posts[activePost].views}</b>
+                {posts[activePost].likes && <span>{posts[activePost].likes}</span>}
+              </div>
+            </div>
             <button className={`social-unmute ${isMuted ? "is-muted" : ""}`} type="button" onClick={toggleMute} aria-label={isMuted ? "解除静音" : "静音"}>
               <span aria-hidden="true">{isMuted ? "◖×" : "◖))"}</span>{isMuted ? "已静音 · 点击开启声音" : "声音已开启"}
             </button>

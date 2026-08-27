@@ -856,3 +856,23 @@ body:has(.profile-page) { height:auto; overflow:auto; background:#e7ddd0; }
 @media (max-width:900px){
   body:has(.skills-hobbies-page){height:auto;overflow:auto}
 }
+
+/* Final content refinements */
+.works-strip>span{grid-template-columns:1fr;min-height:44px}
+.works-strip b{padding:9px 11px;font-size:11px;line-height:1.35}
+.works-strip img,.works-strip .social-thumb{display:none}
+
+.social-profile-card img{height:100%;object-fit:cover;object-position:center;transform:none}
+.social-video-stage{position:relative}
+.social-video-overlay-stats{position:absolute;z-index:3;top:12px;left:12px;display:flex;align-items:center;gap:7px;pointer-events:none}
+.social-video-overlay-stats span{padding:6px 9px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(34,29,27,.72);box-shadow:0 4px 14px rgba(0,0,0,.2);color:#fff;font-size:12px;font-weight:700;letter-spacing:.02em;backdrop-filter:blur(8px)}
+
+.ability-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;max-width:100%}
+.ability-tools span{padding:5px 9px;border:1px solid rgba(71,58,51,.13);border-radius:999px;background:rgba(255,255,255,.67);color:#403833;font-size:8px;line-height:1.15;white-space:nowrap}
+
+@media (max-width:900px){
+  .works-strip b{font-size:13px}
+  .social-video-overlay-stats{top:9px;left:9px;gap:5px}
+  .social-video-overlay-stats span{padding:5px 7px;font-size:10px}
+  .ability-tools span{font-size:9px}
+}

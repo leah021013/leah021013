@@ -3,12 +3,12 @@
 import { useEffect, useState, type CSSProperties } from "react";
 
 const abilities = [
-  { number: "01", title: "用户洞察", english: "USER INSIGHT", text: "从使用场景、反馈和数据里识别真实问题，把模糊感受整理成可行动的需求。", tag: "看见问题" },
-  { number: "02", title: "产品运营", english: "PRODUCT OPS", text: "围绕产品目标拆解路径，协同内容、渠道与活动，让产品被理解、被使用。", tag: "推动落地" },
-  { number: "03", title: "内容策划", english: "CONTENT STRATEGY", text: "把复杂的 AI 产品能力转译成用户愿意看、看得懂，也愿意分享的内容。", tag: "建立认知" },
-  { number: "04", title: "数据复盘", english: "DATA REVIEW", text: "关注曝光、互动、转化与增长，用数据判断原因，并为下一轮行动提供依据。", tag: "验证结果" },
-  { number: "05", title: "协同推进", english: "COLLABORATION", text: "在产品、设计、内容与业务之间对齐信息，拆清节点，把想法推进到上线。", tag: "连接团队" },
-  { number: "06", title: "AI & Vibe Coding", english: "BUILD WITH AI", text: "将需求变成页面、交互和可访问的网站，在与 AI 共创中快速试错、持续迭代。", tag: "快速打样" },
+  { number: "01", title: "用户洞察", english: "USER INSIGHT", text: "从使用场景、反馈和数据里识别真实问题，把模糊感受整理成可行动的需求。", tools: ["问卷、访谈", "用户画像绘制", "用户旅程图绘制"], tag: "看见问题" },
+  { number: "02", title: "设计能力", english: "DESIGN SKILLS", text: "熟练使用各类设计工具和 AIGC 辅助设计工具。", tools: ["PS", "Figma", "墨刀", "Illustrator", "Image2", "Figma Make"], tag: "推动落地" },
+  { number: "03", title: "内容策划", english: "CONTENT STRATEGY", text: "把复杂的 AI 产品能力转译成用户愿意看、看得懂，也愿意分享的内容。", tools: ["文案撰写", "视频剪辑"], tag: "建立认知" },
+  { number: "04", title: "数据复盘", english: "DATA REVIEW", text: "关注曝光、互动、转化与增长，用数据判断原因，并为下一轮行动提供依据。", tools: ["数据透视表", "VLOOKUP"], tag: "验证结果" },
+  { number: "05", title: "协同推进", english: "COLLABORATION", text: "在产品、设计、内容与业务之间对齐信息，拆清节点，把想法推进到上线。", tools: [], tag: "连接团队" },
+  { number: "06", title: "AI & Vibe Coding", english: "BUILD WITH AI", text: "将需求变成页面、交互和可访问的网站，在与 AI 共创中快速试错、持续迭代。", tools: [], tag: "快速打样" },
 ];
 
 const cardPositions = [
@@ -51,14 +51,17 @@ export default function SkillsHobbiesPage() {
         </div>
 
         {activeTab === "skills" ? (
-          <section className={`ability-deck ${spread ? "is-spread" : ""}`} aria-label="产品运营能力卡牌">
+          <section className={`ability-deck ${spread ? "is-spread" : ""}`} aria-label="能力卡牌">
             {abilities.map((ability, index) => {
               const style = { "--card-left": cardPositions[index].left, "--card-top": cardPositions[index].top, "--card-rotate": cardPositions[index].rotate, "--card-delay": `${index * 70}ms` } as CSSProperties;
               return (
                 <article className={`ability-card ability-card-${index + 1}`} style={style} key={ability.number}>
                   <span className="ability-stitch" aria-hidden="true" />
                   <div className="ability-card-meta"><b>{ability.number}</b><small>{ability.english}</small></div>
-                  <h2>{ability.title}</h2><p>{ability.text}</p><strong>{ability.tag} ↗</strong>
+                  <h2>{ability.title}</h2>
+                  <p>{ability.text}</p>
+                  {ability.tools.length > 0 && <div className="ability-tools" aria-label={`${ability.title}工具与方法`}>{ability.tools.map((tool) => <span key={tool}>{tool}</span>)}</div>}
+                  <strong>{ability.tag} ↗</strong>
                 </article>
               );
             })}

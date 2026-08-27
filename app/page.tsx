@@ -97,9 +97,9 @@ export default function Home() {
                 )}
                 {swatch.id === "works-preview" && (
                   <span className="works-strip" aria-hidden="true">
-                    <span><b>01 <i>UI&amp;工业设计作品集</i></b><img src="/images/portfolio/lets-cook.jpg" alt="" /></span>
-                    <span><b>02 <i>社媒运营账号</i></b><i className="social-thumb">DY / RED</i></span>
-                    <span><b>03 <i>Vibe Coding网站实验</i></b><i className="social-thumb">AI / WEB</i></span>
+                    <span><b>01 <i>UI&amp;工业设计作品集</i></b></span>
+                    <span><b>02 <i>社媒运营账号</i></b></span>
+                    <span><b>03 <i>Vibe Coding 网站实验</i></b></span>
                   </span>
                 )}
                 <span className="swatch-title">{swatch.title}</span>
