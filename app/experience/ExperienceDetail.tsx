@@ -5,17 +5,17 @@ export default function ExperienceDetail({ record }: { record: ExperienceRecord 
     <main className={`profile-page experience-detail-page experience-detail-${record.theme}`}>
       <section className="experience-detail-screen">
         <header className="profile-header">
-          <a className="profile-brand" href="/" aria-label="返回首页">
+          <a className="profile-brand" href="./" aria-label="返回首页">
             <span>LZH / SAMPLE ROOM</span>
             <strong>李梓慧的个人打样间</strong>
           </a>
           <nav className="profile-nav" aria-label="网站主导航">
-            <a href="/about">个人简介</a>
-            <a className="is-active" href="/experience" aria-current="page">经历</a>
-            <a href="/works">作品</a>
-            <a href="/skills-hobbies">能力&amp;爱好</a>
+            <a href="about">个人简介</a>
+            <a className="is-active" href="experience" aria-current="page">经历</a>
+            <a href="works">作品</a>
+            <a href="skills-hobbies">能力&amp;爱好</a>
           </nav>
-          <a className="profile-close" href="/" aria-label="关闭经历详情并返回首页">×</a>
+          <a className="profile-close" href="./" aria-label="关闭经历详情并返回首页">×</a>
         </header>
 
         <div className="experience-detail-workspace">
@@ -35,7 +35,7 @@ export default function ExperienceDetail({ record }: { record: ExperienceRecord 
           </aside>
 
           <article className="experience-detail-copy">
-            <a className="experience-back" href="/experience">← 返回全部经历</a>
+            <a className="experience-back" href="experience">← 返回全部经历</a>
             <p className="detail-eyebrow">{record.english} / INTERNSHIP SAMPLE</p>
             <h1>{record.company}</h1>
             {record.legalName && <p className="detail-legal-name">{record.legalName}</p>}
@@ -60,3 +60,4 @@ export default function ExperienceDetail({ record }: { record: ExperienceRecord 
     </main>
   );
 }
+

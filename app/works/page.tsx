@@ -13,11 +13,11 @@ export default function WorksPage() {
     <main className="profile-page works-page">
       <section className="works-first-screen">
         <header className="profile-header">
-          <a className="profile-brand" href="/" aria-label="返回首页"><span>LZH / SAMPLE ROOM</span><strong>李梓慧的个人打样间</strong></a>
+          <a className="profile-brand" href="./" aria-label="返回首页"><span>LZH / SAMPLE ROOM</span><strong>李梓慧的个人打样间</strong></a>
           <nav className="profile-nav" aria-label="网站主导航">
-            <a href="/about">个人简介</a><a href="/experience">经历</a><a className="is-active" href="/works" aria-current="page">作品</a><a href="/skills-hobbies">能力&amp;爱好</a>
+            <a href="about">个人简介</a><a href="experience">经历</a><a className="is-active" href="works" aria-current="page">作品</a><a href="skills-hobbies">能力&amp;爱好</a>
           </nav>
-          <a className="profile-close" href="/" aria-label="关闭作品页面并返回首页">×</a>
+          <a className="profile-close" href="./" aria-label="关闭作品页面并返回首页">×</a>
         </header>
 
         <div className="works-heading">
@@ -28,7 +28,7 @@ export default function WorksPage() {
 
         <section className="works-card-stage" aria-label="三组作品入口">
           {workRecords.map((record) => (
-            <a className={`works-embroidered-card works-card-${record.theme}`} href={`/works/${record.slug}`} key={record.slug}>
+            <a className={`works-embroidered-card works-card-${record.theme}`} href={`works/${record.slug}`} key={record.slug}>
               <span className="works-card-index">NO.{record.number}</span>
               <figure><img src={record.image} alt={`${record.title}猫咪刺绣插画`} /></figure>
               <div><small>{record.english}</small><h2>{record.title}</h2><p>{record.note}</p></div>
@@ -41,3 +41,5 @@ export default function WorksPage() {
     </main>
   );
 }
+
+

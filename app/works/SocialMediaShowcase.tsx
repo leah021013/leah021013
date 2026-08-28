@@ -3,12 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 
 const posts = [
-  { src: "/videos/social/video-01.mp4", label: "AI 修图效果展示", views: "281w播放", likes: "9.4w点赞" },
-  { src: "/videos/social/video-02.mp4", label: "人像氛围感改造", views: "43.6w播放", likes: "7k+点赞" },
-  { src: "/videos/social/video-03.mp4", label: "一键换装前后对比", views: "11.0w播放" },
-  { src: "/videos/social/video-04.mp4", label: "产品功能场景演示", views: "15.0w播放" },
-  { src: "/videos/social/video-05.mp4", label: "AI 玩法内容测试", views: "1.4w播放" },
-  { src: "/videos/social/video-06.mp4", label: "社媒趋势快速响应", views: "8k+播放" },
+  { src: "videos/social/video-01.mp4", label: "AI 修图效果展示", views: "281w播放", likes: "9.4w点赞" },
+  { src: "videos/social/video-02.mp4", label: "人像氛围感改造", views: "43.6w播放", likes: "7k+点赞" },
+  { src: "videos/social/video-03.mp4", label: "一键换装前后对比", views: "11.0w播放" },
+  { src: "videos/social/video-04.mp4", label: "产品功能场景演示", views: "15.0w播放" },
+  { src: "videos/social/video-05.mp4", label: "AI 玩法内容测试", views: "1.4w播放" },
+  { src: "videos/social/video-06.mp4", label: "社媒趋势快速响应", views: "8k+播放" },
 ];
 
 export default function SocialMediaShowcase() {
@@ -48,12 +48,12 @@ export default function SocialMediaShowcase() {
           <div className="social-profile-stack" aria-label="抖音与小红书账号主页截图">
             <a className="social-profile-card social-profile-xhs" href="https://xhslink.cn/m/7eCZsUKFo9k" target="_blank" rel="noreferrer" aria-label="打开爱吃双皮奶的小红书主页">
               <span>XIAOHONGSHU / 小红书</span>
-              <img src="/images/works/social/xiaohongshu-profile-new.jpg" alt="爱吃双皮奶小红书账号主页" />
+              <img src="images/works/social/xiaohongshu-profile-new.jpg" alt="爱吃双皮奶小红书账号主页" />
               <b>进入主页 ↗</b>
             </a>
             <a className="social-profile-card social-profile-douyin" href="https://v.douyin.com/qdg3pDUwR6w/" target="_blank" rel="noreferrer" aria-label="打开葡萄柠檬茶的抖音主页">
               <span>DOUYIN / 抖音</span>
-              <img src="/images/works/social/douyin-profile-new.jpg" alt="葡萄柠檬茶抖音账号主页" />
+              <img src="images/works/social/douyin-profile-new.jpg" alt="葡萄柠檬茶抖音账号主页" />
               <b>进入主页 ↗</b>
             </a>
           </div>
@@ -123,3 +123,4 @@ export default function SocialMediaShowcase() {
     </>
   );
 }
+

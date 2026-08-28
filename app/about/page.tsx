@@ -25,17 +25,17 @@ export default function AboutPage() {
     <main className="profile-page" id="profile-top">
       <section className="profile-first-screen">
         <header className="profile-header">
-          <a className="profile-brand" href="/" aria-label="返回首页">
+          <a className="profile-brand" href="./" aria-label="返回首页">
             <span>LZH / SAMPLE ROOM</span>
             <strong>李梓慧的个人打样间</strong>
           </a>
           <nav className="profile-nav" aria-label="网站主导航">
-            <a className="is-active" href="/about" aria-current="page">个人简介</a>
-            <a href="/experience">经历</a>
-            <a href="/works">作品</a>
-            <a href="/skills-hobbies">能力&amp;爱好</a>
+            <a className="is-active" href="about" aria-current="page">个人简介</a>
+            <a href="experience">经历</a>
+            <a href="works">作品</a>
+            <a href="skills-hobbies">能力&amp;爱好</a>
           </nav>
-          <a className="profile-close" href="/" aria-label="关闭个人简介并返回首页">×</a>
+          <a className="profile-close" href="./" aria-label="关闭个人简介并返回首页">×</a>
         </header>
 
         <div className="profile-workspace">
@@ -50,7 +50,7 @@ export default function AboutPage() {
               {profileTags.map((tag) => <span key={tag}>{tag}</span>)}
             </div>
             <div className="profile-actions">
-              <a className="resume-button" href="/lizihui-resume.pdf" download="李梓慧-28届-华东理工大学-实习6个月-立即到岗.pdf">下载简历 <span>↓</span></a>
+              <a className="resume-button" href="lizihui-resume.pdf" download="李梓慧-28届-华东理工大学-实习6个月-立即到岗.pdf">下载简历 <span>↓</span></a>
               <a className="contact-button" href="#contact-modal">联系我 <span>↗</span></a>
             </div>
           </section>
@@ -71,7 +71,7 @@ export default function AboutPage() {
           <i className="location-pin pin-ecust" aria-hidden="true" />
 
           <article className="education-card education-card-ningbo">
-            <figure><img src="/images/education/ningbo-university.webp" alt="宁波大学校门" /></figure>
+            <figure><img src="images/education/ningbo-university.webp" alt="宁波大学校门" /></figure>
             <div className="education-card-copy">
               <div className="education-card-meta"><time>2021.09—2025.06</time><span>01 / UNDERGRADUATE</span></div>
               <div className="education-card-title"><h3>宁波大学</h3><b>双一流</b></div>
@@ -81,7 +81,7 @@ export default function AboutPage() {
           </article>
 
           <article className="education-card education-card-ecust">
-            <figure><img src="/images/education/ecust.webp" alt="华东理工大学校门" /></figure>
+            <figure><img src="images/education/ecust.webp" alt="华东理工大学校门" /></figure>
             <div className="education-card-copy">
               <div className="education-card-meta"><time>2025.09—至今</time><span>02 / POSTGRADUATE</span></div>
               <div className="education-card-title"><h3>华东理工大学</h3><b>211</b></div>
@@ -106,7 +106,7 @@ export default function AboutPage() {
             <p><span>微信</span><b>Leah99802</b></p>
           </div>
           <figure>
-            <img src="/images/wechat-qr.png" alt="李梓慧的微信二维码" />
+            <img src="images/wechat-qr.png" alt="李梓慧的微信二维码" />
             <figcaption>微信扫码联系我</figcaption>
           </figure>
         </div>
@@ -114,3 +114,4 @@ export default function AboutPage() {
     </main>
   );
 }
+

@@ -6,10 +6,10 @@ const swatches = [
 ];
 
 const swatchHref = (id: string) => {
-  if (id === "profile-preview") return "/about";
-  if (id === "experience-preview") return "/experience";
-  if (id === "works-preview") return "/works";
-  if (id === "off-duty-preview") return "/skills-hobbies";
+  if (id === "profile-preview") return "about";
+  if (id === "experience-preview") return "experience";
+  if (id === "works-preview") return "works";
+  if (id === "off-duty-preview") return "skills-hobbies";
   return `#${id}`;
 };
 
@@ -37,7 +37,7 @@ export default function Home() {
               <p><b>微信</b><span>Leah99802</span></p>
             </div>
             <figure className="wechat-code">
-              <img src="/images/wechat-qr.png" alt="李梓慧的微信二维码" />
+              <img src="images/wechat-qr.png" alt="李梓慧的微信二维码" />
               <figcaption>SCAN TO CONNECT</figcaption>
             </figure>
           </section>
@@ -64,7 +64,7 @@ export default function Home() {
           <div className="pin-cushion" aria-hidden="true"><i /><i /><i /></div>
           <figure className="pinned-photo">
             <span className="photo-pin" aria-hidden="true" />
-            <img src="/images/sewing/scrunchie-process-2.jpg" alt="李梓慧制作的格纹与蕾丝发圈" />
+            <img src="images/sewing/scrunchie-process-2.jpg" alt="李梓慧制作的格纹与蕾丝发圈" />
             <figcaption>OFF DUTY SAMPLE / handmade by LZH</figcaption>
           </figure>
           <div className="board-copy">
@@ -81,7 +81,7 @@ export default function Home() {
                 <span className="swatch-stitch" aria-hidden="true" />
                 <span className="swatch-number">{swatch.number}</span>
                 {swatch.id === "profile-preview" && (
-                  <span className="profile-mini-photo"><img src="/images/profile-photo.webp" alt="" /></span>
+                  <span className="profile-mini-photo"><img src="images/profile-photo.webp" alt="" /></span>
                 )}
                 {swatch.id === "experience-preview" && (
                   <span className="experience-outline" aria-hidden="true">
@@ -126,3 +126,4 @@ export default function Home() {
     </main>
   );
 }
+

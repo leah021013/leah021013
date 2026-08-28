@@ -59,7 +59,7 @@ export default function VibeCodingShowcase() {
 
         <div className="vibe-live-line">
           <div><small>LIVE PRODUCT / 2026</small><strong>这不是概念稿，而是正在被持续修改的真实网站。</strong></div>
-          <a href="/" target="_blank" rel="noreferrer">打开网站首页 ↗</a>
+          <a href="./" target="_blank" rel="noreferrer">打开网站首页 ↗</a>
         </div>
 
         <blockquote>“Vibe Coding 对我来说，不只是让 AI 写代码，而是定义问题、做出判断、表达反馈，并对最终结果负责。”</blockquote>
@@ -102,3 +102,4 @@ export default function VibeCodingShowcase() {
     </section>
   );
 }
+

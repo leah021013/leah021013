@@ -9,3 +9,4 @@ export const metadata: Metadata = {
   twitter: { card: "summary", title: `${record.company}实习 | 李梓慧的个人打样间`, description: record.summary, images: [] },
 };
 export default function BlackAntExperiencePage() { return <ExperienceDetail record={record} />; }
+

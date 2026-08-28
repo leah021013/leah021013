@@ -3,10 +3,10 @@
 import { useRef, useState } from "react";
 
 const photos = [
-  { number: "01", src: "/images/profile-gallery/life-01.jpg", position: "center center" },
-  { number: "02", src: "/images/profile-gallery/life-02.jpg", position: "center 36%" },
-  { number: "03", src: "/images/profile-gallery/life-03.jpg", position: "68% center" },
-  { number: "04", src: "/images/profile-gallery/life-04.jpg", position: "55% center" },
+  { number: "01", src: "images/profile-gallery/life-01.jpg", position: "center center" },
+  { number: "02", src: "images/profile-gallery/life-02.jpg", position: "center 36%" },
+  { number: "03", src: "images/profile-gallery/life-03.jpg", position: "68% center" },
+  { number: "04", src: "images/profile-gallery/life-04.jpg", position: "55% center" },
 ];
 
 export default function PhotoCarousel() {
@@ -58,3 +58,4 @@ export default function PhotoCarousel() {
     </section>
   );
 }
+
